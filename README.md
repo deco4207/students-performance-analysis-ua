@@ -112,4 +112,4 @@
 
 Повний аналіз, включно з дослідженням даних, статистичними розрахунками, побудовою регресійної моделі та візуалізацією результатів, доступний у Colab:
 
-[Переглянути Colab]((https://colab.research.google.com/drive/1FtGR-3hi47nkdpbuF3N2zWIXH-MOCo0-?usp=sharing))
+[Переглянути Colab]([(https://colab.research.google.com/drive/1FtGR-3hi47nkdpbuF3N2zWIXH-MOCo0-?usp=sharing)](https://colab.research.google.com/drive/1FtGR-3hi47nkdpbuF3N2zWIXH-MOCo0-?usp=sharing))
